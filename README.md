@@ -10,11 +10,11 @@
 
 **本仓库不含软件本体。** 这是商业软件，源码不公开，仓库只作说明与下载入口。
 
-### ⬇️ [REA_dist_v2_0_51.zip](http://106.14.76.130/REA/2.0.51/REA_dist_v2_0_51.zip)
+### ⬇️ [REA_dist_v2_0_52.zip](http://106.14.76.130/REA/2.0.52/REA_dist_v2_0_52.zip)
 
 | 版本 | 大小 | 发布日期 | SHA-256 |
 |---|---|---|---|
-| v2.0.51 | 251.2 MB | 2026-11-21 | `53b067e77c60c1b19cbcae8fc3d058730f53bb2ade6e3a63ae91e7c497693d92` |
+| v2.0.52 | 251.6 MB | 2026-11-22 | `16425fde5d89fda69054647f97e6ed3420b25ef3597025023c230c21281e0a9a` |
 
 下载站首页（全部工具）：http://106.14.76.130
 
@@ -22,9 +22,9 @@
 
 ### 配套 AI skill（Claude Code / Codex）
 
-[下载 REA skill v2.0.51](http://106.14.76.130/REA-Skill/2.0.51/REA-Skill_dist_v2_0_51.zip) · 117.6 kB · SHA-256：`e6e525a80e448bfd79bcc7b865f609d95d0faaf514a053b53cada8c1522300d3`
+[下载 REA skill v2.0.52](http://106.14.76.130/REA-Skill/2.0.52/REA-Skill_dist_v2_0_52.zip) · 117.9 kB · SHA-256：`e1d9a335d2ddde738c2b1651a141b04be6dae4a08e68873637a0f47ee93f6dec`
 
-解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.51 同步，安装它不改变 REA 的商业授权要求。
+解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.52 同步，安装它不改变 REA 的商业授权要求。
 
 ## 🔑 授权
 
@@ -51,6 +51,12 @@
 | 远程控制 | SCPI over TCP/IP |
 | 输出 | 眼高 / 眼宽 / 余量 |
 
+
+## v2.0.52 更新
+
+- 修正 Expert 光链路的 TDECQ 抖动注入与采样。正弦和高斯随机抖动作用在电光转换前的发射边沿，眼图与参考接收机共用受扰光功率波形。受扰信号的 TDECQ 在有效时间范围内搜索双采样窗位置。
+
+在发行包的可见界面和 TCP SCPI 上核对零抖动、正弦抖动、高斯随机抖动及混合抖动的输入波形、眼图和 TDECQ。
 
 ## v2.0.51 更新
 

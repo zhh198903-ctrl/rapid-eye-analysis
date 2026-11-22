@@ -10,11 +10,11 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### ⬇️ [REA_dist_v2_0_51.zip](http://106.14.76.130/REA/2.0.51/REA_dist_v2_0_51.zip)
+### ⬇️ [REA_dist_v2_0_52.zip](http://106.14.76.130/REA/2.0.52/REA_dist_v2_0_52.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.51 | 251.2 MB | 2026-11-21 | `53b067e77c60c1b19cbcae8fc3d058730f53bb2ade6e3a63ae91e7c497693d92` |
+| v2.0.52 | 251.6 MB | 2026-11-22 | `16425fde5d89fda69054647f97e6ed3420b25ef3597025023c230c21281e0a9a` |
 
 All tools: http://106.14.76.130
 
@@ -22,9 +22,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.51](http://106.14.76.130/REA-Skill/2.0.51/REA-Skill_dist_v2_0_51.zip) · 117.6 kB · SHA-256: `e6e525a80e448bfd79bcc7b865f609d95d0faaf514a053b53cada8c1522300d3`
+[Download REA skill v2.0.52](http://106.14.76.130/REA-Skill/2.0.52/REA-Skill_dist_v2_0_52.zip) · 117.9 kB · SHA-256: `e1d9a335d2ddde738c2b1651a141b04be6dae4a08e68873637a0f47ee93f6dec`
 
-Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.51 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.52 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -51,6 +51,12 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.52 changes
+
+- Corrected jitter injection and TDECQ sampling in Expert optical links. Sinusoidal and Gaussian random jitter move the transmitted edges before electro-optical conversion. The eye and reference receiver use the same impaired optical-power waveform. TDECQ searches the valid timing range for the two sampling windows.
+
+Verified the input waveform, eye and TDECQ for clean, sinusoidal, Gaussian random and mixed jitter with the packaged Windows GUI and TCP SCPI.
 
 ## v2.0.51 changes
 
