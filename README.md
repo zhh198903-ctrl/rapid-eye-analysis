@@ -10,11 +10,13 @@
 
 **本仓库不含软件本体。** 这是商业软件，源码不公开，仓库只作说明与下载入口。
 
-### ⬇️ [REA_dist_v2_0_52.zip](http://106.14.76.130/REA/2.0.52/REA_dist_v2_0_52.zip)
+### Windows · [REA_dist_v2_0_53.zip](http://106.14.76.130/REA/2.0.53/REA_dist_v2_0_53.zip)
 
 | 版本 | 大小 | 发布日期 | SHA-256 |
 |---|---|---|---|
-| v2.0.52 | 251.6 MB | 2026-11-22 | `16425fde5d89fda69054647f97e6ed3420b25ef3597025023c230c21281e0a9a` |
+| v2.0.53 | 253.4 MB | 2026-11-29 | `bf1a5713567e36acbb724b0e0446bcc1ae56d89b281540ba068dff26d0507af4` |
+
+**Mac（Apple Silicon）** · [REA 2.0.52，构建 20261128.1524](http://106.14.76.130/REA-Mac/2.0.52/REA-Mac_dist_v2_0_52.zip) · 246.6 MB · SHA-256 `be87d7a824ef11c64d02e126d14322d710977d3861690fe799999e81868f27e9`
 
 下载站首页（全部工具）：http://106.14.76.130
 
@@ -22,9 +24,9 @@
 
 ### 配套 AI skill（Claude Code / Codex）
 
-[下载 REA skill v2.0.52](http://106.14.76.130/REA-Skill/2.0.52/REA-Skill_dist_v2_0_52.zip) · 117.9 kB · SHA-256：`e1d9a335d2ddde738c2b1651a141b04be6dae4a08e68873637a0f47ee93f6dec`
+[下载 REA skill v2.0.53](http://106.14.76.130/REA-Skill/2.0.53/REA-Skill_dist_v2_0_53.zip) · 118.4 kB · SHA-256：`c64b79915012d035d0cd254a2ea12640d29d11a3aba153caa517c85f91e07f76`
 
-解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.52 同步，安装它不改变 REA 的商业授权要求。
+解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.53 同步，安装它不改变 REA 的商业授权要求。
 
 ## 🔑 授权
 
@@ -51,6 +53,14 @@
 | 远程控制 | SCPI over TCP/IP |
 | 输出 | 眼高 / 眼宽 / 余量 |
 
+
+## v2.0.53 更新
+
+- 新增十个原生编译的测量模块，覆盖眼图引擎、光链、抖动与 CDR、电眼 EECQ、信道指标、眼图模板和 IBIS 仿真。
+
+- 同步 Expert 眼图界面与 SCPI 的眼高、眼宽和活动眼。完全闭合的电眼按调制格式返回逐眼零开口，接收波形无摆幅时返回零眼。端口配对候选并列时显示默认选择。清空信道后同步清除旧端口，Normal 与 Expert 保存的空信道配置可原样回存。软件授权管理页打开时，SCPI 激活或停用会同步刷新状态和剩余次数。
+
+核对 Windows 可见界面与 TCP SCPI 的判决点编辑、全闭与无摆幅电眼、端口配对并列和有限分差。核对空信道配置回存、反向 S2P 和旧配置继承。保留文件加载失败后的清理和提示。核对授权页保持打开时，SCPI 加额和停用均更新显示。
 
 ## v2.0.52 更新
 

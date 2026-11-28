@@ -10,11 +10,13 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### ⬇️ [REA_dist_v2_0_52.zip](http://106.14.76.130/REA/2.0.52/REA_dist_v2_0_52.zip)
+### Windows · [REA_dist_v2_0_53.zip](http://106.14.76.130/REA/2.0.53/REA_dist_v2_0_53.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.52 | 251.6 MB | 2026-11-22 | `16425fde5d89fda69054647f97e6ed3420b25ef3597025023c230c21281e0a9a` |
+| v2.0.53 | 253.4 MB | 2026-11-29 | `bf1a5713567e36acbb724b0e0446bcc1ae56d89b281540ba068dff26d0507af4` |
+
+**Mac (Apple silicon)** · [REA 2.0.52, build 20261128.1524](http://106.14.76.130/REA-Mac/2.0.52/REA-Mac_dist_v2_0_52.zip) · 246.6 MB · SHA-256 `be87d7a824ef11c64d02e126d14322d710977d3861690fe799999e81868f27e9`
 
 All tools: http://106.14.76.130
 
@@ -22,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.52](http://106.14.76.130/REA-Skill/2.0.52/REA-Skill_dist_v2_0_52.zip) · 117.9 kB · SHA-256: `e1d9a335d2ddde738c2b1651a141b04be6dae4a08e68873637a0f47ee93f6dec`
+[Download REA skill v2.0.53](http://106.14.76.130/REA-Skill/2.0.53/REA-Skill_dist_v2_0_53.zip) · 118.4 kB · SHA-256: `c64b79915012d035d0cd254a2ea12640d29d11a3aba153caa517c85f91e07f76`
 
-Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.52 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.53 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -51,6 +53,14 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.53 changes
+
+- Ten more measurement modules ship as native extensions, covering the eye engine, optical chain, jitter and CDR, EECQ, channel metrics, eye masks and IBIS simulation.
+
+- Expert eye height, width and active-eye readings now match the GUI after a decision-point edit. Fully closed electrical eyes report zero openings for each eye. A flat received waveform reports zero eyes. The pairing hint now identifies ties and shows the default selection. Clearing the channel clears its port choices so empty channel configurations round-trip in both Normal and Expert. The open license dialog refreshes its status and remaining runs after SCPI activation or deactivation.
+
+Checked decision edits, closed and flat electrical eyes, and tied and finite-gap port pairing in the Windows GUI and TCP SCPI. Verified empty-channel configuration round trips, reversed S2P and legacy configuration inheritance. Also checked cleanup and reporting after a file-load failure. Checked that the open license dialog updates when SCPI adds or clears trial runs.
 
 ## v2.0.52 changes
 
