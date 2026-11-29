@@ -16,7 +16,7 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 |---|---|---|---|
 | v2.0.53 | 253.4 MB | 2026-11-29 | `bf1a5713567e36acbb724b0e0446bcc1ae56d89b281540ba068dff26d0507af4` |
 
-**Mac (Apple silicon)** · [REA 2.0.52, build 20261128.1524](http://106.14.76.130/REA-Mac/2.0.52/REA-Mac_dist_v2_0_52.zip) · 246.6 MB · SHA-256 `be87d7a824ef11c64d02e126d14322d710977d3861690fe799999e81868f27e9`
+**Mac (Apple silicon)** · [REA 2.0.53, build 20261129.0245](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `db3b25941912c475e33a0475500517eeabd0470ce130fbdc403b5727da19244d`
 
 All tools: http://106.14.76.130
 
