@@ -10,11 +10,11 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### Windows · [REA_dist_v2_0_55.zip](http://106.14.76.130/REA/2.0.55/REA_dist_v2_0_55.zip)
+### Windows · [REA_dist_v2_0_56.zip](http://106.14.76.130/REA/2.0.56/REA_dist_v2_0_56.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.55 | 253.5 MB | 2026-12-03 | `dca98f6d2af9097f9f46f7c84903aec71bf3907743604c26db63c81d3c1628f5` |
+| v2.0.56 | 253.5 MB | 2026-12-03 | `d8237dca088070a9052a7c6ee0b900912eb6741bffbf05a6b389944618fb62f2` |
 
 **Mac (Apple silicon)** · [REA 2.0.53, build 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
 
@@ -24,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.55](http://106.14.76.130/REA-Skill/2.0.55/REA-Skill_dist_v2_0_55.zip) · 118.9 kB · SHA-256: `792cdb8f18f13c478576fb6f2a6694da56eea2cd1c412ce39bbc182411fcecba`
+[Download REA skill v2.0.56](http://106.14.76.130/REA-Skill/2.0.56/REA-Skill_dist_v2_0_56.zip) · 119.5 kB · SHA-256: `74c1bc188ce665e4481e7375032c0b0e7380a61fbc97de9d8af002f2cf256ab3`
 
-Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.55 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.56 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -53,6 +53,10 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.56 changes
+
+The TDECQ reference equalizer always uses Process Spectrum for equivalent-time noise, including when loading older configurations. Under Filter, select Process Spectrum (default) or Preserve RMS for the Gaussian SIRC channel noise model.
 
 ## v2.0.55 changes
 
