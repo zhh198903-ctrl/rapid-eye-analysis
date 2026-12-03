@@ -10,11 +10,11 @@
 
 **本仓库不含软件本体。** 这是商业软件，源码不公开，仓库只作说明与下载入口。
 
-### Windows · [REA_dist_v2_0_53.zip](http://106.14.76.130/REA/2.0.53/REA_dist_v2_0_53.zip)
+### Windows · [REA_dist_v2_0_54.zip](http://106.14.76.130/REA/2.0.54/REA_dist_v2_0_54.zip)
 
 | 版本 | 大小 | 发布日期 | SHA-256 |
 |---|---|---|---|
-| v2.0.53 | 253.4 MB | 2026-11-29 | `bf1a5713567e36acbb724b0e0446bcc1ae56d89b281540ba068dff26d0507af4` |
+| v2.0.54 | 253.5 MB | 2026-12-03 | `597f8124a5a3f32faf16f70f5f6fee540618878ffdcece74645ac105e845821c` |
 
 **Mac（Apple Silicon）** · [REA 2.0.53，构建 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
 
@@ -24,9 +24,9 @@
 
 ### 配套 AI skill（Claude Code / Codex）
 
-[下载 REA skill v2.0.53](http://106.14.76.130/REA-Skill/2.0.53/REA-Skill_dist_v2_0_53.zip) · 118.4 kB · SHA-256：`c64b79915012d035d0cd254a2ea12640d29d11a3aba153caa517c85f91e07f76`
+[下载 REA skill v2.0.54](http://106.14.76.130/REA-Skill/2.0.54/REA-Skill_dist_v2_0_54.zip) · 118.8 kB · SHA-256：`87f37c06666f99753e43f00ed30ec6186284edd298a94ce2b8871b113029d415`
 
-解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.53 同步，安装它不改变 REA 的商业授权要求。
+解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.54 同步，安装它不改变 REA 的商业授权要求。
 
 ## 🔑 授权
 
@@ -53,6 +53,10 @@
 | 远程控制 | SCPI over TCP/IP |
 | 输出 | 眼高 / 眼宽 / 余量 |
 
+
+## v2.0.54 更新
+
+TDECQ 支持等效时间采样噪声频谱处理，并提供保持 RMS 的自定义对照。Clause 180 D3.3 参考接收机使用已知 PAM4 码型训练与测量，分别报告均衡前后的光调制幅度。修正 COM 导入及 Inner FEC 结果和噪声预算。
 
 ## v2.0.53 更新
 
