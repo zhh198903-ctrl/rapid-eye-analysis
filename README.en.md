@@ -10,11 +10,11 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### Windows · [REA_dist_v2_0_54.zip](http://106.14.76.130/REA/2.0.54/REA_dist_v2_0_54.zip)
+### Windows · [REA_dist_v2_0_55.zip](http://106.14.76.130/REA/2.0.55/REA_dist_v2_0_55.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.54 | 253.5 MB | 2026-12-03 | `597f8124a5a3f32faf16f70f5f6fee540618878ffdcece74645ac105e845821c` |
+| v2.0.55 | 253.5 MB | 2026-12-03 | `dca98f6d2af9097f9f46f7c84903aec71bf3907743604c26db63c81d3c1628f5` |
 
 **Mac (Apple silicon)** · [REA 2.0.53, build 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
 
@@ -24,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.54](http://106.14.76.130/REA-Skill/2.0.54/REA-Skill_dist_v2_0_54.zip) · 118.8 kB · SHA-256: `87f37c06666f99753e43f00ed30ec6186284edd298a94ce2b8871b113029d415`
+[Download REA skill v2.0.55](http://106.14.76.130/REA-Skill/2.0.55/REA-Skill_dist_v2_0_55.zip) · 118.9 kB · SHA-256: `792cdb8f18f13c478576fb6f2a6694da56eea2cd1c412ce39bbc182411fcecba`
 
-Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.54 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.55 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -53,6 +53,10 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.55 changes
+
+The Clause 180 receiver now searches intermediate sampling phases before reporting that a narrow eye cannot meet target SER. Explicit phase selection is preserved.
 
 ## v2.0.54 changes
 

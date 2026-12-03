@@ -10,11 +10,11 @@
 
 **本仓库不含软件本体。** 这是商业软件，源码不公开，仓库只作说明与下载入口。
 
-### Windows · [REA_dist_v2_0_54.zip](http://106.14.76.130/REA/2.0.54/REA_dist_v2_0_54.zip)
+### Windows · [REA_dist_v2_0_55.zip](http://106.14.76.130/REA/2.0.55/REA_dist_v2_0_55.zip)
 
 | 版本 | 大小 | 发布日期 | SHA-256 |
 |---|---|---|---|
-| v2.0.54 | 253.5 MB | 2026-12-03 | `597f8124a5a3f32faf16f70f5f6fee540618878ffdcece74645ac105e845821c` |
+| v2.0.55 | 253.5 MB | 2026-12-03 | `dca98f6d2af9097f9f46f7c84903aec71bf3907743604c26db63c81d3c1628f5` |
 
 **Mac（Apple Silicon）** · [REA 2.0.53，构建 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
 
@@ -24,9 +24,9 @@
 
 ### 配套 AI skill（Claude Code / Codex）
 
-[下载 REA skill v2.0.54](http://106.14.76.130/REA-Skill/2.0.54/REA-Skill_dist_v2_0_54.zip) · 118.8 kB · SHA-256：`87f37c06666f99753e43f00ed30ec6186284edd298a94ce2b8871b113029d415`
+[下载 REA skill v2.0.55](http://106.14.76.130/REA-Skill/2.0.55/REA-Skill_dist_v2_0_55.zip) · 118.9 kB · SHA-256：`792cdb8f18f13c478576fb6f2a6694da56eea2cd1c412ce39bbc182411fcecba`
 
-解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.54 同步，安装它不改变 REA 的商业授权要求。
+解压后，将 `rea-scpi` 文件夹放入 `%USERPROFILE%/.agents/skills/`（Codex）或 `%USERPROFILE%/.claude/skills/`（Claude Code）。技能说明与 v2.0.55 同步，安装它不改变 REA 的商业授权要求。
 
 ## 🔑 授权
 
@@ -53,6 +53,10 @@
 | 远程控制 | SCPI over TCP/IP |
 | 输出 | 眼高 / 眼宽 / 余量 |
 
+
+## v2.0.55 更新
+
+修正 Clause 180 参考接收机对窄眼的自动相位搜索。在首轮采样位置均无法达到目标 SER 时，进一步细扫相邻位置，并保留手动锁定相位。
 
 ## v2.0.54 更新
 
