@@ -10,11 +10,11 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### Windows · [REA_dist_v2_0_56.zip](http://106.14.76.130/REA/2.0.56/REA_dist_v2_0_56.zip)
+### Windows · [REA_dist_v2_0_57.zip](http://106.14.76.130/REA/2.0.57/REA_dist_v2_0_57.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.56 | 253.5 MB | 2026-12-03 | `d8237dca088070a9052a7c6ee0b900912eb6741bffbf05a6b389944618fb62f2` |
+| v2.0.57 | 253.8 MB | 2026-12-05 | `5098677e317b2feb7d3212f4cc6b666b80b473cbbf3e56128238ac34a0faec3c` |
 
 **Mac (Apple silicon)** · [REA 2.0.53, build 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
 
@@ -24,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.56](http://106.14.76.130/REA-Skill/2.0.56/REA-Skill_dist_v2_0_56.zip) · 119.5 kB · SHA-256: `74c1bc188ce665e4481e7375032c0b0e7380a61fbc97de9d8af002f2cf256ab3`
+[Download REA skill v2.0.57](http://106.14.76.130/REA-Skill/2.0.57/REA-Skill_dist_v2_0_57.zip) · 119.8 kB · SHA-256: `27395e180cbce6e4c6d857032210afb5e59ce6655bde19c0d3364f327444df34`
 
-Extract the archive and copy the `rea-scpi` folder to `%USERPROFILE%/.agents/skills/` (Codex) or `%USERPROFILE%/.claude/skills/` (Claude Code). The skill matches v2.0.56 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The skill matches v2.0.57 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -53,6 +53,11 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.57 changes
+
+- Corrected the SSPRQ generator. All 65,535 PAM4 symbols match the IEEE reference sequence. Repeat measurements that used the previous SSPRQ implementation.
+- The eye view adds electrical and optical noise spectra, band integration and CSV export. Simulated optical transmitter RIN OMA uses P802.3dj D3.1 settings, without applied optical return loss or a compliance verdict.
 
 ## v2.0.56 changes
 
