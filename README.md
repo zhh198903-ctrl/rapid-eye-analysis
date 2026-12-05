@@ -16,7 +16,7 @@
 |---|---|---|---|
 | v2.0.57 | 253.8 MB | 2026-12-05 | `5098677e317b2feb7d3212f4cc6b666b80b473cbbf3e56128238ac34a0faec3c` |
 
-**Mac（Apple Silicon）** · [REA 2.0.53，构建 20261129.1452](http://106.14.76.130/REA-Mac/2.0.53/REA-Mac_dist_v2_0_53.zip) · 246.6 MB · SHA-256 `ac164a028d51c073d16bfc2eefd3ebb399f306130ebffa80d1befb1c2525bccc`
+**Mac（Apple Silicon）** · [REA 2.0.56，构建 20261204.0348](http://106.14.76.130/REA-Mac/2.0.56/REA-Mac_dist_v2_0_56.zip) · 246.9 MB · SHA-256 `1a55b329141a78a9cbb782148a630a26291cbcbb9cce43339bf772b9ccd5b14d`
 
 下载站首页（全部工具）：http://106.14.76.130
 
