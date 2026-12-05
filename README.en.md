@@ -10,11 +10,11 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### Windows · [REA_dist_v2_0_57.zip](http://106.14.76.130/REA/2.0.57/REA_dist_v2_0_57.zip)
+### Windows · [REA_dist_v2_0_58.zip](http://106.14.76.130/REA/2.0.58/REA_dist_v2_0_58.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.57 | 253.8 MB | 2026-12-05 | `5098677e317b2feb7d3212f4cc6b666b80b473cbbf3e56128238ac34a0faec3c` |
+| v2.0.58 | 253.8 MB | 2026-12-05 | `7020b00c733e045ed94569024ada1886b5be3d48e5d8c99863f0fa471015abe4` |
 
 **Mac (Apple silicon)** · [REA 2.0.56, build 20261204.0348](http://106.14.76.130/REA-Mac/2.0.56/REA-Mac_dist_v2_0_56.zip) · 246.9 MB · SHA-256 `1a55b329141a78a9cbb782148a630a26291cbcbb9cce43339bf772b9ccd5b14d`
 
@@ -24,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.57](http://106.14.76.130/REA-Skill/2.0.57/REA-Skill_dist_v2_0_57.zip) · 119.8 kB · SHA-256: `27395e180cbce6e4c6d857032210afb5e59ce6655bde19c0d3364f327444df34`
+[Download REA skill v2.0.58](http://106.14.76.130/REA-Skill/2.0.58/REA-Skill_dist_v2_0_58.zip) · 120.0 kB · SHA-256: `f36ce824e513893792257b70d6004064fdb4f652cbc0dde0488a13dc6accbc50`
 
-Extract the archive and copy the `rea-scpi` folder to `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The skill matches v2.0.57 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The skill matches v2.0.58 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -53,6 +53,11 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.58 changes
+
+- Corrected the reported SSPRQ period. Expert mode reports missing, too-short or nonbinary custom pattern files to prevent measuring a different pattern.
+- Fixed probe reports for partial FEC results and an unwanted eye generation when resetting floating equalizers via SCPI.
 
 ## v2.0.57 changes
 
