@@ -10,13 +10,13 @@ Computes eye diagrams straight from S-parameters. Normal and Expert share FFE / 
 
 **This repository does not ship the software itself.** It is a commercial product with closed source; this repo is only a description and download entry.
 
-### Windows · [REA_dist_v2_0_59.zip](http://106.14.76.130/REA/2.0.59/REA_dist_v2_0_59.zip)
+### Windows · [REA_dist_v2_0_60.zip](http://106.14.76.130/REA/2.0.60/REA_dist_v2_0_60.zip)
 
 | Version | Size | Released | SHA-256 |
 |---|---|---|---|
-| v2.0.59 | 253.8 MB | 2026-12-06 | `a4e4d086a910a7dd6157db7a5137e0b1baaf68c323adbc86dcc0ace781e0d670` |
+| v2.0.60 | 253.9 MB | 2026-12-07 | `e1579fd55cf0613b8af63fafb2ee1b5ebdda7d40a322a12e4600b775e3dd5924` |
 
-**Mac (Apple silicon)** · [REA 2.0.56, build 20261204.0348](http://106.14.76.130/REA-Mac/2.0.56/REA-Mac_dist_v2_0_56.zip) · 246.9 MB · SHA-256 `1a55b329141a78a9cbb782148a630a26291cbcbb9cce43339bf772b9ccd5b14d`
+**Mac (Apple silicon)** · [REA 2.0.59, build 20261206.0415](http://106.14.76.130/REA-Mac/2.0.59/REA-Mac_dist_v2_0_59.zip) · 247.2 MB · SHA-256 `3e022a1e32e749faff5e466c2249dc8e53ddedc5cb393a74508722c24c489b34`
 
 All tools: http://106.14.76.130
 
@@ -24,9 +24,9 @@ The download site supports resumable downloads (HTTP Range).
 
 ### Companion AI skill (Claude Code / Codex)
 
-[Download REA skill v2.0.59](http://106.14.76.130/REA-Skill/2.0.59/REA-Skill_dist_v2_0_59.zip) · 120.3 kB · SHA-256: `39d39a95410196e3e1871de08e51f2f6344ee69084f62740d361224fd700ba44`
+[Download REA skill v2.0.60](http://106.14.76.130/REA-Skill/2.0.60/REA-Skill_dist_v2_0_60.zip) · 120.7 kB · SHA-256: `5787166b20d0ed49da6b1f3a69a49f5c9b303d63aecf0663e7cf95278c958073`
 
-Extract the archive and copy the `rea-scpi` folder to `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The skill matches v2.0.59 and does not change REA licensing requirements.
+Extract the archive and copy the `rea-scpi` folder to `~/.agents/skills/` (Codex) or `~/.claude/skills/` (Claude Code). The skill matches v2.0.60 and does not change REA licensing requirements.
 
 ## 🔑 License
 
@@ -53,6 +53,12 @@ This software is proprietary; the source code is not published.
 | Remote control | SCPI over TCP/IP |
 | Output | Eye height / eye width / margin |
 
+
+## v2.0.60 changes
+
+- Noise Spectrum adapts to samples per UI and record duration. Set peak resolution and total samples independently.
+- Inspect finer peak detail and actual sample and segment counts, with controls that wrap in narrow windows.
+- Pressing Enter on a frequency marker in an enlarged probe no longer opens the export dialog.
 
 ## v2.0.59 changes
 
